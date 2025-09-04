@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToDo App</title>
+  <link rel="stylesheet" href="./styles/reset.css">
+  <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body class="content">
+  <main class="main">
+
+    <section class="todo">
+
+      <div class="todo-input">
+        <form action="form" class="form">
+          <input id="taskInput" type="text" class="form-control" placeholder="Добавить задачу" required>
+          <button type="submit" class="todo-input-button">
+            <img src="./img/Plus.svg" alt="Добавить задачу" class="button-img">
+          </button>
+        </form>
+      </div>
+
+      <div class="todo-tasks">
+
+        <h3 class="todo-tasks-heading">Список задач - 4</h3>
+
+        <ul class="todo-tasks-list">
+
+          <li class="todo-tasks-list-empty" id="todo-empty">
+            <p class="list-item-text">
+              Пока нет задач : ]
+            </p>
+          </li>
+          
+        </ul>
+
+      </div>
+
+  </main>
+  
+  <script src="./js/main.js"></script>
+</body>
+</html>
